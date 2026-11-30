@@ -6,10 +6,10 @@ Debian/Ubuntu packages for **folio**. folio is a fast LaTeX-document compiler wr
 
 | Package | What it contains |
 |---|---|
-| `folio` | The compiler, plus its own data tree: Computer Modern, Latin Modern, EC/cm-super (common shapes), URW Times/Helvetica/Courier, AMS fonts, hyphenation for 12 languages, and BibTeX base and natbib styles. About 30 MB download and 41 MB installed. |
+| `folio` | The compiler, plus its own data tree: Computer Modern, Latin Modern, EC/cm-super (common shapes), URW Times/Helvetica/Courier, AMS fonts, hyphenation for 12 languages, and BibTeX base and natbib styles. About 39 MB download and 56 MB installed. |
 | `folio-fonts-extra` | Optional. Rare cm-super shapes, every Latin Modern encoding, and Palatino, New Century, Bookman, Avant Garde and Zapf Chancery. |
 
-The packages run on **amd64** systems with glibc ≥ 2.34: Debian 12 (bookworm) or later, and Ubuntu 22.04 or later.
+The packages run on **amd64** systems with glibc ≥ 2.35: Debian 12 (bookworm) or later, and Ubuntu 22.04 or later.
 
 ## Install
 
@@ -74,7 +74,7 @@ sudo rm /etc/apt/sources.list.d/folio.list /etc/apt/keyrings/folio-archive-keyri
 
 ## Source code and licences
 
-folio is free software under **GPL-2.0-or-later**. Every release publishes the complete corresponding source as `folio-<version>-source.tar.zst`. It contains folio, every vendored Rust dependency (for 0.1.0-alpha.1 this includes slimtex, a GPL port of pdfTeX used for font and image embedding), and builds offline. The bundled TeX data files keep their own licences: LPPL, GPL, OFL, GUST, Knuth and others. These are listed in `/usr/share/doc/folio/copyright`.
+folio is free software under **GPL-2.0-or-later**. Every release publishes the complete corresponding source as `folio-<version>-source.tar.zst`. It contains folio and every vendored Rust dependency, and builds offline. (0.1.0-alpha.1 also contained slimtex, a GPL port of pdfTeX; folio no longer uses it since 0.1.0-alpha.2.) The bundled TeX data files keep their own licences: LPPL, GPL, OFL, GUST, Knuth and others. These are listed in `/usr/share/doc/folio/copyright`.
 
 ---
 

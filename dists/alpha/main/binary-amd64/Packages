@@ -19,6 +19,27 @@ Description: extra fonts for folio
  Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
  tree in /usr/share/folio/texmf-extra.
 
+Package: folio-fonts-extra
+Architecture: all
+Version: 0.1.0~alpha2
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 46650
+Depends: folio (>= 0.1.0~alpha2)
+Filename: pool/alpha/f/folio-fonts-extra/folio-fonts-extra_0.1.0~alpha2_all.deb
+Size: 43186288
+MD5sum: fb8f559f72f827bd7e06d56f0b8cca66
+SHA1: 660636ae53a39fefcaf1607f84ca92503fed5bdc
+SHA256: cc3cb06cc1ce1a7c014ccc11e10c03a1d54d1f04d576a56b51000d7374da88b3
+SHA512: 71c75e6013aa4cbec7f00adc559bee8944d58193ac9640f39fe8391c2b960a93092bd9a81ae33daa1e76f955df068679bceab651b32acd9982c5411ab723130a
+Homepage: https://github.com/Flecart/folio
+Description: extra fonts for folio
+ The rest of cm-super (all EC shapes and sizes), every Latin Modern
+ encoding and the other PSNFSS families (Palatino, New Century
+ Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
+ tree in /usr/share/folio/texmf-extra.
+
 Package: folio
 Architecture: amd64
 Version: 0.1.0~alpha1
@@ -47,4 +68,34 @@ Description: spec-first LaTeX document compiler
  .
  An installed TeX Live, if any, is used for files the data tree does
  not have, and enables the slimtex fallback engine.
+
+Package: folio
+Architecture: amd64
+Version: 0.1.0~alpha2
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 57331
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2)
+Suggests: folio-fonts-extra, texlive-latex-base, texlive-latex-recommended
+Filename: pool/alpha/f/folio/folio_0.1.0~alpha2_amd64.deb
+Size: 40870476
+MD5sum: 6db8e5b355992a5d0f4e7b643ae45e8a
+SHA1: f91ea0365bc16c646c712b3c8561298677f42e64
+SHA256: d9c4a3986827a9b62c2f3e1aceb1ffe668458e863d5920b3dd20f8175521b9f9
+SHA512: 03c894a948d825b8fc769ea92240aafb0818c8f143added3e5050409a068023c1f8cc5bc7c92b69628db8e517547c5ddcdb54f9309c05af229c178c78a47c525
+Homepage: https://github.com/Flecart/folio
+Description: spec-first LaTeX document compiler
+ folio compiles LaTeX documents to PDF with its own consistent
+ semantics; it is written from scratch in Rust.
+ .
+ This package is self-contained and needs no TeX Live: it ships
+ folio's curated data tree in /usr/share/folio/texmf (Computer
+ Modern, AMS, Latin Modern, the EC metrics with the common cm-super
+ shapes, URW Times/Helvetica/Courier, hyphenation patterns for twelve
+ languages and the standard BibTeX styles).
+ .
+ An installed TeX Live, if any, is used for files the data tree does
+ not have, and its pdflatex is the fallback engine for documents
+ outside folio's language.
 
