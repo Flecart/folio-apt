@@ -40,6 +40,27 @@ Description: extra fonts for folio
  Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
  tree in /usr/share/folio/texmf-extra.
 
+Package: folio-fonts-extra
+Architecture: all
+Version: 0.1.0~alpha3
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 46650
+Depends: folio (>= 0.1.0~alpha3)
+Filename: pool/alpha/f/folio-fonts-extra/folio-fonts-extra_0.1.0~alpha3_all.deb
+Size: 43186908
+MD5sum: dbfb9837ccb5e7f2398909627ab0252d
+SHA1: 1831db938628a10b7d0cdf20d46afbe624bef91e
+SHA256: 7e31380f89827aa2d011b9af8eebf485fadf638ccd30be0e69c1f1264052e6ca
+SHA512: 20f7ae5ebc4832db686ee6b177dc8d4f2b2d69ef76460b2fa4a98e80e5033e25b213aa238ce9bb2f9c45169372e371248b4d5a3487cb4f8995e31c59ac314078
+Homepage: https://github.com/Flecart/folio
+Description: extra fonts for folio
+ The rest of cm-super (all EC shapes and sizes), every Latin Modern
+ encoding and the other PSNFSS families (Palatino, New Century
+ Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
+ tree in /usr/share/folio/texmf-extra.
+
 Package: folio
 Architecture: amd64
 Version: 0.1.0~alpha1
@@ -84,6 +105,36 @@ MD5sum: 6db8e5b355992a5d0f4e7b643ae45e8a
 SHA1: f91ea0365bc16c646c712b3c8561298677f42e64
 SHA256: d9c4a3986827a9b62c2f3e1aceb1ffe668458e863d5920b3dd20f8175521b9f9
 SHA512: 03c894a948d825b8fc769ea92240aafb0818c8f143added3e5050409a068023c1f8cc5bc7c92b69628db8e517547c5ddcdb54f9309c05af229c178c78a47c525
+Homepage: https://github.com/Flecart/folio
+Description: spec-first LaTeX document compiler
+ folio compiles LaTeX documents to PDF with its own consistent
+ semantics; it is written from scratch in Rust.
+ .
+ This package is self-contained and needs no TeX Live: it ships
+ folio's curated data tree in /usr/share/folio/texmf (Computer
+ Modern, AMS, Latin Modern, the EC metrics with the common cm-super
+ shapes, URW Times/Helvetica/Courier, hyphenation patterns for twelve
+ languages and the standard BibTeX styles).
+ .
+ An installed TeX Live, if any, is used for files the data tree does
+ not have, and its pdflatex is the fallback engine for documents
+ outside folio's language.
+
+Package: folio
+Architecture: amd64
+Version: 0.1.0~alpha3
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 62932
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2)
+Suggests: folio-fonts-extra, texlive-latex-base, texlive-latex-recommended
+Filename: pool/alpha/f/folio/folio_0.1.0~alpha3_amd64.deb
+Size: 41369032
+MD5sum: c8b4bb92fe6d37a421f3a3e8a3e47cd1
+SHA1: 84ea008eefe29b43b3126e82cb3fb3d4c8e67f97
+SHA256: 68c3ef24a11572c8467211b8eed581ca8df0d98f7a3cfe7d0e8a4736696a1ac3
+SHA512: 37dbae52f559d9d8154c42d1bc2bcc246d88535b100336330cbb47339a9a4cd361ca8b728bf6309c5e2a03d7b485fe30f29a58cfe2f6c996e661c0c1a11cbcbc
 Homepage: https://github.com/Flecart/folio
 Description: spec-first LaTeX document compiler
  folio compiles LaTeX documents to PDF with its own consistent

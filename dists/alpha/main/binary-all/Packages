@@ -40,3 +40,24 @@ Description: extra fonts for folio
  Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
  tree in /usr/share/folio/texmf-extra.
 
+Package: folio-fonts-extra
+Architecture: all
+Version: 0.1.0~alpha3
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 46650
+Depends: folio (>= 0.1.0~alpha3)
+Filename: pool/alpha/f/folio-fonts-extra/folio-fonts-extra_0.1.0~alpha3_all.deb
+Size: 43186908
+MD5sum: dbfb9837ccb5e7f2398909627ab0252d
+SHA1: 1831db938628a10b7d0cdf20d46afbe624bef91e
+SHA256: 7e31380f89827aa2d011b9af8eebf485fadf638ccd30be0e69c1f1264052e6ca
+SHA512: 20f7ae5ebc4832db686ee6b177dc8d4f2b2d69ef76460b2fa4a98e80e5033e25b213aa238ce9bb2f9c45169372e371248b4d5a3487cb4f8995e31c59ac314078
+Homepage: https://github.com/Flecart/folio
+Description: extra fonts for folio
+ The rest of cm-super (all EC shapes and sizes), every Latin Modern
+ encoding and the other PSNFSS families (Palatino, New Century
+ Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
+ tree in /usr/share/folio/texmf-extra.
+

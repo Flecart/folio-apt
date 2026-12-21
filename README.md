@@ -52,6 +52,14 @@ Every release also includes `SHA256SUMS` and its signature, `SHA256SUMS.asc`. To
 gpg --verify SHA256SUMS.asc SHA256SUMS && sha256sum -c --ignore-missing SHA256SUMS
 ```
 
+### Data packs
+
+From 0.1.0-alpha.3, files a document needs that are not in the installed data tree are downloaded on demand from [Flecart/folio-data](https://github.com/Flecart/folio-data) and cached (`folio fetch`, `folio cache`; `--offline` turns it off). folio checks the pack index against the hash it pins and against the Minisign key in `folio-packs.pub` (key ID `5682876AC95C5001`), which is signed with the release GPG key above:
+
+```sh
+gpg --verify folio-packs.pub.asc folio-packs.pub
+```
+
 ### Other Linux distributions
 
 Unpack `folio-<version>-x86_64-linux.tar.zst` anywhere (`tar --zstd -xf ...`). The binary finds its data tree next to itself.
