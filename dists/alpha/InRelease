@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: alpha
 Components: main
-Date: Mon, 21 Dec 2026 16:48:20 +0000
+Date: Sat, 26 Dec 2026 14:07:48 +0000
 Description: folio LaTeX compiler
 Label: folio
 Origin: folio
 Suite: alpha
 MD5Sum:
- cc9214c5c8ffd94c02206e57abc0ad3b             2775 main/binary-all/Packages
- 3d27c6a73ccc401007c37f8009b88f2e             1020 main/binary-all/Packages.gz
- dae818fd46d5e64befc846b413c9efd5             6764 main/binary-amd64/Packages
- 52a2cfa0d19ecd79a4311ba2b92418f4             2058 main/binary-amd64/Packages.gz
+ 69362501a255e7d520d12527434908fb             2775 main/binary-all/Packages
+ a6fd2018756303c32a7df1fb51132ba1             1020 main/binary-all/Packages.gz
+ 72f7bdb3e3c13d400e3c2405778f38ca             6804 main/binary-amd64/Packages
+ e6e29a4e2f7e565484af5ada8a2e9b84             2037 main/binary-amd64/Packages.gz
 SHA1:
- 1c29063d0f82e5af480a445be6e3e62a6ddac6d1             2775 main/binary-all/Packages
- 398727648b48f72d412b6f38296328657c862404             1020 main/binary-all/Packages.gz
- dcd19d6564f9cbf4cafc99e9c8af059413b20195             6764 main/binary-amd64/Packages
- cd065277935c8c57c8eb7b5ca1a63632924742a5             2058 main/binary-amd64/Packages.gz
+ 1a86a7daf571e5a74d1d1944043bd2e0d3acf39f             2775 main/binary-all/Packages
+ 1e0ed521a07e5e650bb6dbc14b8be8bf2c01f550             1020 main/binary-all/Packages.gz
+ 9d047fec099bc9222f846386f090db12457cf805             6804 main/binary-amd64/Packages
+ 188cf6a79f4250cad2c5803b607f036b16a82f01             2037 main/binary-amd64/Packages.gz
 SHA256:
- 3f0fdf035de85931456339d66bd8d886437978116cea0e1ae57f9554903d024a             2775 main/binary-all/Packages
- fc87119ca8e5f023eca7dba8cd47df2a23400dab8aed9f0461a5eb0826eedfa5             1020 main/binary-all/Packages.gz
- 89678268984c98d07d5dc19f2f802eb0739296086dea9ca0965b86bdd25ec8ab             6764 main/binary-amd64/Packages
- 01f591283a1e874644fb98cd19ad2902ad11d4185493f1394720c08d733a3f78             2058 main/binary-amd64/Packages.gz
+ 724dc9cc58e42f71ef817c2e4424e814b0adc2f9e2d9559cdcda4de93eef7507             2775 main/binary-all/Packages
+ 83b99f7812923d6c3abae2ad02c52778732a53f00be153ca765e6669d13a433c             1020 main/binary-all/Packages.gz
+ 2e8852674087e1fb72362dac7387196b99b4f6089d7a835511df7187435b8843             6804 main/binary-amd64/Packages
+ ed00e9d264a8a8086eaa73ba6ada57aadd7c817f7b092ddaf57301a685669257             2037 main/binary-amd64/Packages.gz
 SHA512:
- e884eadb17e6fe50c60498d0fb905bcd52a74f54221f44ea3d39e1b7ae4c4baee268f54d03dd253fe5bff6f512b26c2b80067297f4f5372ccc1c58f4441c516b             2775 main/binary-all/Packages
- ec0feb7a87372ac768e6e43a5d947b3073a916bdbc86e760d9c8679b7538a6daadbf7f1a048d0bfb7a148831c6bcaaafcf0cd738b0e1f81889633c33641ab8eb             1020 main/binary-all/Packages.gz
- 6c8093f48a74e36301f1ca5ac295e5792cf34962ce1e75a1d5ccf11b05095988660899634bd12a67cab936f552bcb79ece0b0c69321327731de6c2ce0e972e15             6764 main/binary-amd64/Packages
- 09f48a5033229aa24d83c502b5b2e37f63a8336b92fab11b00a10a20a75341534b512dac537e937a19e983fea541828c46e56854cf3660fa2c3b31f38cb8743d             2058 main/binary-amd64/Packages.gz
+ b552d458a264e39d51c0e945ce38bb4dfd064b404f552c9c6aa75a2b1410389be8dc09435e24367420095de37538252f2acdf9911eef1e61eef893d5b6bd8b0c             2775 main/binary-all/Packages
+ 71e83f4c77ed41dcb7f7e8126d496b7b63907dde9bf2b00994eebb5015ec71790d4b9b5219f3cd5b6f116ab8e2c8f8357a3eb99db919cd27da865dfa7ab29c66             1020 main/binary-all/Packages.gz
+ dfac3a8a23a111c8d1278fd2ce4ea484f5fd6f08dde2fd25f76912ffa84421706fdf69a8a345e6c16a41d8e04d066260f49418c5cea103b5471b0b935f5c6d30             6804 main/binary-amd64/Packages
+ 090f54956fafbf946b46a2830c4df252d2167e7e3ea4253d8cabb3fe516d682da4059a94915afebafd2068c65ae1e6d1e7b52234031a88fa7f441c45d82947e1             2037 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS4lGEL9nD1HCSmRctUgMZxJ8h06AUCaylYVAAKCRBUgMZxJ8h0
-6JOFAQCDDzyMHKOsCZuU7At62SBYQ02p1u2Q33YmH651cdn6ngD/UH9ZcTFFQ1F6
-/qwOWBAnyPQT6LcTXfTXyJyMISjxxw8=
-=/D4I
+iHUEARYKAB0WIQS4lGEL9nD1HCSmRctUgMZxJ8h06AUCay/KNAAKCRBUgMZxJ8h0
+6N6rAP9R+C3mxgMrYfKXRhvDVrMC/hLd2/u0irm2uDbNHxApzQD+PkRWASrWPys1
+Hx4div9jID2V8CbxFek5Uy66zRPPEAs=
+=ZTqB
 -----END PGP SIGNATURE-----

@@ -1,26 +1,5 @@
 Package: folio-fonts-extra
 Architecture: all
-Version: 0.1.0~alpha1
-Priority: optional
-Section: tex
-Maintainer: folio developers <folio@users.noreply.github.com>
-Installed-Size: 46650
-Depends: folio (>= 0.1.0~alpha1)
-Filename: pool/alpha/f/folio-fonts-extra/folio-fonts-extra_0.1.0~alpha1_all.deb
-Size: 43188056
-MD5sum: 1fead170d6c6304282e76912e401aba3
-SHA1: 56d9f7cce36855c896add690d8497f72db5bd139
-SHA256: 345abdd2dac20356715251fd345b01a9a3975ec2c95c784d3be6d1002d4acd1a
-SHA512: 6ab6aba44e15da3c05d8fd04feda685c484e2a6707d1e264bd9ed39b7aac221fe3a06c91e05f07b83e8fd3eb045efe42d707b8f23eb5f8a54fe45fa42b1732c7
-Homepage: https://github.com/Flecart/folio
-Description: extra fonts for folio
- The rest of cm-super (all EC shapes and sizes), every Latin Modern
- encoding and the other PSNFSS families (Palatino, New Century
- Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
- tree in /usr/share/folio/texmf-extra.
-
-Package: folio-fonts-extra
-Architecture: all
 Version: 0.1.0~alpha2
 Priority: optional
 Section: tex
@@ -54,6 +33,27 @@ MD5sum: dbfb9837ccb5e7f2398909627ab0252d
 SHA1: 1831db938628a10b7d0cdf20d46afbe624bef91e
 SHA256: 7e31380f89827aa2d011b9af8eebf485fadf638ccd30be0e69c1f1264052e6ca
 SHA512: 20f7ae5ebc4832db686ee6b177dc8d4f2b2d69ef76460b2fa4a98e80e5033e25b213aa238ce9bb2f9c45169372e371248b4d5a3487cb4f8995e31c59ac314078
+Homepage: https://github.com/Flecart/folio
+Description: extra fonts for folio
+ The rest of cm-super (all EC shapes and sizes), every Latin Modern
+ encoding and the other PSNFSS families (Palatino, New Century
+ Schoolbook, Bookman, Avant Garde, Zapf Chancery), as a folio data
+ tree in /usr/share/folio/texmf-extra.
+
+Package: folio-fonts-extra
+Architecture: all
+Version: 0.1.0~alpha4
+Priority: optional
+Section: tex
+Maintainer: folio developers <folio@users.noreply.github.com>
+Installed-Size: 46650
+Depends: folio (>= 0.1.0~alpha4)
+Filename: pool/alpha/f/folio-fonts-extra/folio-fonts-extra_0.1.0~alpha4_all.deb
+Size: 43187280
+MD5sum: d4683423e28c70326609dd6e79285866
+SHA1: c7f03a08dcda8fe2d73b6d6055df90ba20a02611
+SHA256: 8a6e6a99bce3acfcdc57070db4d32d2f28afe8da987f44a5b1b51a399a02e06b
+SHA512: 10638685e1c04f40f0b63ca8f040fe1a8bb4fde320364cd431e7109c1ae9336e942af27997e6c7377d52d7db402a388a439ed40dcf98c9fee5d9d42867029eee
 Homepage: https://github.com/Flecart/folio
 Description: extra fonts for folio
  The rest of cm-super (all EC shapes and sizes), every Latin Modern
